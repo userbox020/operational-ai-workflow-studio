@@ -1,0 +1,59 @@
+[
+  {
+    "assessment": {
+      "workflow_name": "New hire onboarding coordination",
+      "business_area": "hr",
+      "business_owner": "People Operations Lead",
+      "current_process": "A coordinator copies approved starter details into separate access, equipment, and orientation checklists.",
+      "pain_points": ["Repeated data entry", "Unclear task ownership", "Late access setup"],
+      "monthly_volume": 35,
+      "minutes_per_item": 55,
+      "error_rate_percent": 12,
+      "systems": ["HRIS", "ticket queue", "shared checklist"],
+      "data_sensitivity": "restricted",
+      "desired_outcome": "prepare a complete onboarding task handoff without exposing employee data",
+      "success_metric": "95% of tasks assigned before the employee start date"
+    },
+    "case_description": "Prepare standard tasks for an approved new starter; personal identifiers are held in the source system.",
+    "requested_action": "create_task",
+    "action_inputs": {"queue": "people-operations", "template": "standard-onboarding"}
+  },
+  {
+    "assessment": {
+      "workflow_name": "Invoice exception triage",
+      "business_area": "finance",
+      "business_owner": "Accounts Payable Manager",
+      "current_process": "Analysts inspect invoice notes and route exceptions to purchasing or vendor operations for clarification.",
+      "pain_points": ["Inconsistent categories", "Duplicate follow-up", "Aging exceptions"],
+      "monthly_volume": 850,
+      "minutes_per_item": 9,
+      "error_rate_percent": 8,
+      "systems": ["invoice platform", "procurement portal"],
+      "data_sensitivity": "internal",
+      "desired_outcome": "create a consistent review task for each invoice exception",
+      "success_metric": "80% of exceptions correctly routed on first review"
+    },
+    "case_description": "An invoice has an amount mismatch and needs purchasing review before any payment decision.",
+    "requested_action": "create_task",
+    "action_inputs": {"queue": "invoice-exceptions", "category": "amount-mismatch"}
+  },
+  {
+    "assessment": {
+      "workflow_name": "Customer escalation summary",
+      "business_area": "customer_success",
+      "business_owner": "Customer Success Operations Lead",
+      "current_process": "A manager reads account notes and manually prepares a concise escalation brief for the response team.",
+      "pain_points": ["Context is scattered", "Customers repeat details", "Updates miss promised dates"],
+      "monthly_volume": 120,
+      "minutes_per_item": 24,
+      "error_rate_percent": 15,
+      "systems": ["CRM", "support queue", "knowledge base"],
+      "data_sensitivity": "internal",
+      "desired_outcome": "provide a cited escalation handoff and recommended owner",
+      "success_metric": "90% of receiving teams accept the handoff without clarification"
+    },
+    "case_description": "Summarize the impact, previous attempts, urgency, and next update for a priority escalation.",
+    "requested_action": "research_only",
+    "action_inputs": {}
+  }
+]
